@@ -176,7 +176,7 @@ main {
 /* Wing flutter animation on the SVG wing group */
 .bee-wings {
     animation: wing-flutter 0.18s ease-in-out infinite alternate;
-    transform-origin: 210px 150px;
+    transform-origin: 62px 42px;
 }
 
 @keyframes wing-flutter {
